@@ -5,6 +5,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
+
+// Projet TPPressing - Florian Courcenet & Nathan Pourquier
+// Version finale validee pour le rendu GitHub
+
 package tppressing;
 
 import java.io.IOException;
